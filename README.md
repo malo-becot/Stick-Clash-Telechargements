@@ -6,7 +6,7 @@ Jeu de combat de stickmen pour Windows, de 1 à 4 joueurs, en local ou en ligne.
 
 1. Ouvre la [dernière version](../../releases/latest) et télécharge **Stick-Clash-…-Windows.zip**.
 2. Décompresse le zip où tu veux (clic droit > Extraire tout), puis lance **Stick Clash.exe**.
-3. À partir de la version 5, le jeu te propose tout seul les nouvelles versions au démarrage.
+3. À partir de la version 1.0.0 (plus récente que la bêta 4.0.0), le jeu te propose tout seul les nouvelles versions au démarrage.
 
 ## Manette téléphone (Android)
 
